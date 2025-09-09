@@ -14,10 +14,10 @@ Das Dashboard zeigt die folgenden Hauptkategorien:
 - **2. Detailansicht**: Bietet eine tiefere Analyse mit geografischen Karten und zusätzlichen Metriken.
 
 ## Skrinshots
-- [ ] Platzhalter für Screenshot der Verkäufe: ![./sales.png]()
-- [ ] Platzhalter für Screenshot der Logistik: ![logistic.png]()
-- [ ] Platzhalter für Screenshot der Zahlungen: ![./payments.png]()
-- [ ] Platzhalter für Screenshot der Bewertungen: ![./reviews.png]()
+- [ ] Platzhalter für Screenshot der Verkäufe: ![](./sales.png)
+- [ ] Platzhalter für Screenshot der Logistik: ![](./logistics.png)
+- [ ] Platzhalter für Screenshot der Zahlungen: ![](./payments.png)
+- [ ] Platzhalter für Screenshot der Bewertungen: ![](./reviews.png)
 
 ## Installation
 1. Laden Sie die Power BI Desktop-Software herunter und installieren Sie sie.
